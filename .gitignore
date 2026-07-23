@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Credentials
+kaggle.json
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Data
+data/
